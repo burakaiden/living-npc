@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "npcs": [
+    {
+      "name": "Selim",
+      "events": [
+        {"start": 60, "activity": "Sleeping", "rain": ""},
+        {"start": 390, "activity": "Having breakfast", "rain": ""},
+        {"start": 420, "activity": "Opening the shop", "rain": ""},
+        {"start": 540, "activity": "Reading the newspaper", "rain": ""},
+        {"start": 750, "activity": "Having lunch", "rain": ""},
+        {"start": 900, "activity": "Going to the coffeehouse", "rain": "Staying at the shop"},
+        {"start": 1020, "activity": "Working at the shop", "rain": ""},
+        {"start": 1320, "activity": "Relaxing", "rain": ""}
+      ]
+    }
+  ]
+}
