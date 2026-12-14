@@ -1,6 +1,58 @@
-# Living NPC 0.1
+# Living NPC
 
-Design daily routines for game characters in a browser, preview how rain changes their plans, and export schedules as JSON. The editor runs offline without a build step or external dependencies.
+An early-stage, open-source toolkit for independent game developers.
+
+## About
+
+Living NPC is an experimental toolkit designed for solo indie
+developers working without sponsors, publisher funding, or
+dedicated engineering teams.
+
+The goal is to make game development more accessible by providing
+lightweight, reusable, and engine-independent tools.
+
+## Motivation
+
+While developing my own independent game, currently under the
+codename "I Am Alive", I encountered challenges in creating
+believable NPC routines and dynamic character behaviors.
+
+This project emerged from those challenges, with the intention
+of sharing reusable solutions with other independent developers.
+
+## Current Features
+
+- Daily NPC scheduling
+- Dynamic weather-based behaviors
+- Interactive timeline
+- Real-time schedule simulation
+- JSON import and export
+- Offline functionality
+- Zero external dependencies
+
+## Roadmap
+
+- [x] Core scheduling system
+- [x] Browser-based routine editor
+- [x] Conditional weather behaviors
+- [x] Automated testing
+- [ ] Drag-and-drop timeline
+- [ ] NPC personality system
+- [ ] Advanced conditional behaviors
+- [ ] Godot integration
+- [ ] Unity integration
+- [ ] Visual world simulation
+
+## Project Status
+
+Living NPC is currently in its early development stage and
+is independently maintained by a solo developer.
+
+The long-term vision is to build a free and accessible collection
+of development tools for independent creators worldwide.
+
+Contributions, feedback, and suggestions are welcome.
+
 
 ## Try the shopkeeper demo
 
